@@ -1,0 +1,1 @@
+// Entry moved to index.jsx for JSX parsing under Vite
